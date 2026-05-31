@@ -1,0 +1,25 @@
+{
+  "name": "programacaoii_trabalho_crud",
+  "version": "1.0.0",
+  "description": "Trabalho de programação 2 criação de um crud usuários",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DannGms/programacaoII_trabalho_crud.git"
+  },
+  "keywords": [],
+  "author": "daniel bernardo",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/DannGms/programacaoII_trabalho_crud/issues"
+  },
+  "homepage": "https://github.com/DannGms/programacaoII_trabalho_crud#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "sqlite3": "^6.0.1"
+  }
+}
